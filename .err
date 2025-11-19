@@ -1,0 +1,48 @@
+In file included from main.cpp:1:
+include/Queue.hpp: In instantiation of ‘Queue<T, allocator_type>::Queue(std::size_t, std::pmr::polymorphic_allocator<_Tp1>) [with T = int; allocator_type = std::pmr::polymorphic_allocator<int>; std::size_t = long unsigned int]’:
+main.cpp:24:72:   required from here
+include/Queue.hpp:16:21: warning: ‘Queue<int>::queue_capacity’ will be initialized after [-Wreorder]
+   16 |         std::size_t queue_capacity;
+      |                     ^~~~~~~~~~~~~~
+include/Queue.hpp:15:21: warning:   ‘std::size_t Queue<int>::queue_size’ [-Wreorder]
+   15 |         std::size_t queue_size;
+      |                     ^~~~~~~~~~
+include/Queue.hpp:21:9: warning:   when initialized here [-Wreorder]
+   21 |         Queue(std::size_t capacity, std::pmr::polymorphic_allocator<T> alloc = {})
+      |         ^~~~~
+include/Queue.hpp: In instantiation of ‘Queue<T, allocator_type>::~Queue() [with T = int; allocator_type = std::pmr::polymorphic_allocator<int>]’:
+main.cpp:24:72:   required from here
+include/Queue.hpp:197:54: warning: ‘void std::pmr::polymorphic_allocator<_Tp>::destroy(_Up*) [with _Up = int; _Tp = int]’ is deprecated: use 'allocator_traits::destroy' instead [-Wdeprecated-declarations]
+  197 |                         polymorphic_allocator.destroy(data_pointer.get() + i);
+      |                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:58,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/ostream:40,
+                 from /usr/include/c++/13/bits/unique_ptr.h:42,
+                 from /usr/include/c++/13/memory:78,
+                 from include/ListMemoryResource.hpp:2,
+                 from include/Queue.hpp:1:
+/usr/include/c++/13/bits/memory_resource.h:311:9: note: declared here
+  311 |         destroy(_Up* __p)
+      |         ^~~~~~~
+include/Queue.hpp: In instantiation of ‘Queue<T, allocator_type>::Queue(std::size_t, std::pmr::polymorphic_allocator<_Tp1>) [with T = Person; allocator_type = std::pmr::polymorphic_allocator<Person>; std::size_t = long unsigned int]’:
+main.cpp:36:74:   required from here
+include/Queue.hpp:16:21: warning: ‘Queue<Person, std::pmr::polymorphic_allocator<Person> >::queue_capacity’ will be initialized after [-Wreorder]
+   16 |         std::size_t queue_capacity;
+      |                     ^~~~~~~~~~~~~~
+include/Queue.hpp:15:21: warning:   ‘std::size_t Queue<Person, std::pmr::polymorphic_allocator<Person> >::queue_size’ [-Wreorder]
+   15 |         std::size_t queue_size;
+      |                     ^~~~~~~~~~
+include/Queue.hpp:21:9: warning:   when initialized here [-Wreorder]
+   21 |         Queue(std::size_t capacity, std::pmr::polymorphic_allocator<T> alloc = {})
+      |         ^~~~~
+include/Queue.hpp: In instantiation of ‘Queue<T, allocator_type>::~Queue() [with T = Person; allocator_type = std::pmr::polymorphic_allocator<Person>]’:
+main.cpp:36:74:   required from here
+include/Queue.hpp:197:54: warning: ‘void std::pmr::polymorphic_allocator<_Tp>::destroy(_Up*) [with _Up = Person; _Tp = Person]’ is deprecated: use 'allocator_traits::destroy' instead [-Wdeprecated-declarations]
+  197 |                         polymorphic_allocator.destroy(data_pointer.get() + i);
+      |                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/13/bits/memory_resource.h:311:9: note: declared here
+  311 |         destroy(_Up* __p)
+      |         ^~~~~~~

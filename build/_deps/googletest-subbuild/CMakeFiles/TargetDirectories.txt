@@ -1,0 +1,3 @@
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab5/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab5/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab5/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

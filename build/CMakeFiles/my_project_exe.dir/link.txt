@@ -1,0 +1,1 @@
+/usr/bin/c++  -Werror=maybe-uninitialized CMakeFiles/my_project_exe.dir/main.cpp.o -o my_project_exe 
